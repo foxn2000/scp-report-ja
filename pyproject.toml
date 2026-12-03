@@ -1,7 +1,7 @@
 [project]
 name = "scp-report-ja"
 version = "0.1.0"
-description = "SCP 報告書作業ベンチマークの verifiers v1 評価環境"
+description = "SCP 現場通達ベンチマークの verifiers v1 評価環境"
 readme = "README.md"
 license = "CC-BY-SA-4.0"
 requires-python = ">=3.11,<3.14"
